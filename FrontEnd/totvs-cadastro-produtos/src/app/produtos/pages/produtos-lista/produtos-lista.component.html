@@ -1,0 +1,36 @@
+<div class="toolbar">
+  <button type="button" (click)="novo()">+ Novo Produto</button>
+</div>
+
+<div *ngIf="carregando">Carregando...</div>
+<div *ngIf="erro" class="erro">{{ erro }}</div>
+
+<table *ngIf="!carregando && produtos.length" class="tabela">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Nome</th>
+      <th>Preço</th>
+      <th>Ativo</th>
+      <th>Data Cadastro</th>
+      <th>Ações</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let produto of produtos">
+      <td>{{ produto.id }}</td>
+      <td>{{ produto.nome }}</td>
+      <td>R$ {{ produto.preco | number:'1.2-2' }}</td>
+      <td>{{ produto.ativo ? 'Sim' : 'Não' }}</td>
+      <td>{{ produto.dataCadastro | date:'short' }}</td>
+      <td>
+        <button type="button" (click)="editar(produto)">Editar</button>
+        <button type="button" class="danger" (click)="excluir(produto)">Excluir</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<div *ngIf="!carregando && !produtos.length">
+  Nenhum produto cadastrado.
+</div>

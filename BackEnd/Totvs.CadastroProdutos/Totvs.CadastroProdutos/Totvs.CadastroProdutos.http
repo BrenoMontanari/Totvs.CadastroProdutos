@@ -1,0 +1,6 @@
+@Totvs.CadastroProdutos_HostAddress = http://localhost:5078
+
+GET {{Totvs.CadastroProdutos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

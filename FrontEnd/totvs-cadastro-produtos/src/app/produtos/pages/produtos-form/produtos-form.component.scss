@@ -1,0 +1,70 @@
+.form-produto {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+
+  label {
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+
+  input,
+  textarea {
+    padding: 6px 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+  }
+}
+
+.checkbox {
+  flex-direction: row;
+  align-items: center;
+
+  label {
+    font-weight: normal;
+  }
+
+  input {
+    margin-right: 8px;
+    width: auto;
+  }
+}
+
+.botoes {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+
+  button {
+    padding: 8px 16px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+  }
+
+  button[type='submit'] {
+    background-color: #1976d2;
+    color: #fff;
+  }
+
+  .secundario {
+    background-color: #e0e0e0;
+  }
+}
+
+.msg-erro {
+  color: #e53935;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.erro {
+  color: #e53935;
+  margin-bottom: 8px;
+}

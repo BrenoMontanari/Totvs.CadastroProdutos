@@ -1,0 +1,16 @@
+# BackEnd - .NET / Visual Studio
+BackEnd/**/bin/
+BackEnd/**/obj/
+BackEnd/**/.vs/
+BackEnd/**/*.user
+BackEnd/**/*.suo
+
+# FrontEnd - Angular
+FrontEnd/**/node_modules/
+FrontEnd/**/dist/
+FrontEnd/**/.angular/
+
+# Sistema operacional / logs
+Thumbs.db
+.DS_Store
+*.log
